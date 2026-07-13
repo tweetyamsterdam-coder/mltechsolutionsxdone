@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planifier un appel — ML Tech Solutions</title>
+<meta name="description" content="Réservez un appel de 15 minutes pour cadrer votre pilote : zone, critères, démarrage sous 7 jours.">
+<meta property="og:title" content="Planifier un appel — ML Tech Solutions">
+<meta property="og:description" content="Réservez un créneau de 15 minutes. Zone, critères, démarrage du pilote sous 7 jours.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_BE">
+<link rel="icon" type="image/png" href="assets/img/logo-64.png">
+<link rel="apple-touch-icon" href="assets/img/logo-128.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+
+<!-- NAV (same as index, links back to the landing page) -->
+<nav class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html" aria-label="ML Tech Solutions — retour à l'accueil">
+      <span class="brand-mark"><img src="assets/img/logo-128.png" alt="" width="34" height="34"></span>
+      <span class="brand-name">ML Tech Solutions</span>
+    </a>
+    <div class="nav-l">
+      <a href="index.html#probleme">Pourquoi</a>
+      <a href="index.html#methode">Méthode</a>
+      <a href="index.html#comparatif">Comparatif</a>
+      <a href="index.html#zones">Zones</a>
+      <a href="index.html#faq">FAQ</a>
+    </div>
+    <a class="btn btn-navy" href="contact.html" aria-current="page">Nous contacter</a>
+  </div>
+</nav>
+
+<!-- INTRO -->
+<header class="book-head">
+  <div class="ambient" aria-hidden="true">
+    <div class="wash"></div>
+  </div>
+  <div class="wrap">
+    <div class="book-head-in" data-stagger>
+      <p class="label reveal">Planifier un appel</p>
+      <h1 class="reveal">Réservez un appel de 15 minutes</h1>
+      <p class="lead reveal">Choisissez un créneau qui vous convient. On discutera de votre zone, vos critères, et on pourra démarrer le pilote sous 7 jours.</p>
+    </div>
+  </div>
+</header>
+
+<!-- CALENDAR -->
+<section class="book">
+  <div class="wrap">
+    <div class="book-cal reveal">
+      <iframe src="https://calendar.google.com/appointments/schedules/AcZssZ3TIFZyA-lMUTJ5Fxw5WADn9DGfooEi-_ZLGkhpDz6VTPQGRLIOHy-eW5VmWyt7_KkqXaDm2TYi?gv=true" title="Réserver un créneau — ML Tech Solutions" loading="eager"></iframe>
+    </div>
+
+    <!-- PRE-QUALIFICATION FORM
+         Submits via a pre-filled mailto: (no backend required).
+         To switch to a form backend later (e.g. Formspree): add
+         action="https://formspree.io/f/YOUR_FORM_ID" method="POST" to the
+         <form> tag, add name="" attributes to the fields, and remove the
+         #bookForm mailto handler in assets/js/main.js. -->
+    <div class="book-grid" data-stagger>
+      <div class="reveal">
+        <h2>Aidez-nous à préparer l'appel</h2>
+        <p class="lead">Trois informations suffisent pour arriver à l'appel avec une proposition de zone et de critères déjà esquissée. Envoyez-les après avoir réservé votre créneau — ou pendant, ça prend trente secondes.</p>
+      </div>
+      <form class="book-form reveal" id="bookForm" novalidate>
+        <div class="field">
+          <label for="f-entreprise">Nom de l'entreprise <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="f-entreprise" autocomplete="organization" required>
+        </div>
+        <div class="field">
+          <label for="f-secteur">Secteur d'activité</label>
+          <select id="f-secteur">
+            <option>Châssis &amp; menuiseries</option>
+            <option>Isolation</option>
+            <option>Solaire &amp; pompes à chaleur</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-zone">Zone d'intervention principale <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="f-zone" placeholder="Ex. : 60 km autour de Namur" required>
+        </div>
+        <div class="field">
+          <label for="f-volume">Volume de chantiers par mois <span class="opt">(facultatif)</span></label>
+          <input type="text" id="f-volume" placeholder="Ex. : 10–15 chantiers">
+        </div>
+        <button type="submit" class="btn btn-blue">Envoyer ces infos par email</button>
+        <p class="form-note">Ouvre votre logiciel d'email avec les informations pré-remplies — rien n'est envoyé sans votre validation.</p>
+      </form>
+    </div>
+
+    <p class="book-alt reveal">Vous préférez un contact direct ? <a href="mailto:info@ml-techsolutions.com">info@ml-techsolutions.com</a> · <a href="tel:+31683256925">+31 6 83 25 69 25</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="foot">
+    <span class="b">
+      <span class="brand-mark brand-mark-dark"><img src="assets/img/logo-128.png" alt="" width="28" height="28"></span>
+      ML Tech Solutions
+    </span>
+    <span>Prise de rendez-vous qualifiés · Belgique &amp; Luxembourg · © 2026</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
