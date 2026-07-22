@@ -1,4 +1,4 @@
-/* ML Tech Solutions — main.js
+/* Lean Bridge Solutions — main.js
    Scroll reveals · count-ups · hero parallax · timeline draw · nav state · FAQ accordion
    No dependencies. Everything respects prefers-reduced-motion. */
 (function () {
@@ -121,7 +121,7 @@
         "\nSecteur d'activité : " + v('f-secteur') +
         "\nZone d'intervention principale : " + v('f-zone') +
         "\nVolume de chantiers par mois : " + (v('f-volume') || '—');
-      window.location.href = 'mailto:info@ml-techsolutions.com' +
+      window.location.href = 'mailto:info@leanbridge-solutions.com' +
         '?subject=' + encodeURIComponent("Préparation d'appel — " + v('f-entreprise')) +
         '&body=' + encodeURIComponent(body);
     });

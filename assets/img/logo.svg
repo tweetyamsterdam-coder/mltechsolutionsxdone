@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="15" fill="#111827"/>
+  <!-- arch -->
+  <path d="M14 43 C 20 26, 44 26, 50 43" stroke="#10B981" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <!-- center suspender -->
+  <path d="M32 31 V42" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+  <!-- deck -->
+  <path d="M10 43 H54" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- piers -->
+  <path d="M20 44 V51 M44 44 V51" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>
